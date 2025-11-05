@@ -1,0 +1,58 @@
+name: feely
+description: "하루의 기분을 이모지로 기록하는 감정 다이어리"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # 달력
+  table_calendar: ^3.1.2
+  
+  # 로컬 저장
+  sqflite: ^2.3.3
+  path_provider: ^2.1.3
+  path: ^1.9.0
+  
+  # 상태 관리
+  flutter_riverpod: ^2.5.1
+  
+  # 이미지
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.3.0
+  
+# UI/UX
+  fluttertoast: ^8.2.4
+
+  # 날짜/포맷
+  intl: ^0.20.2
+  
+  # JSON
+  json_annotation: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^5.0.0
+  
+  # 코드 생성
+  build_runner: ^2.4.11
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+  
+  # 추후 assets 추가 시:
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
